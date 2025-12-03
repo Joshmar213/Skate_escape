@@ -1,0 +1,13 @@
+# settings.py
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+FPS = 60
+
+# Físicas
+GRAVITY = 0.8
+JUMP_FORCE = -16
+SCROLL_SPEED = 5
+
+# Colores
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
